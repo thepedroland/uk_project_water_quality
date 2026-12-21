@@ -1,0 +1,15 @@
+code,parameter,unit,low_limit,high_limit
+ALKY,Alkalinity,mg/l CaCO3,10.000,200.000
+ALUMINIUM,Aluminium,ug/l,,200.000
+CALCIUM,Calcium,mg/l,10.000,100.000
+CHLORIDE,Chloride,mg/l,,250.000
+DOC,Dissolved organic carbon,mg/l,,10.000
+IRON,Iron,ug/l,,200.000
+MAGNESIUM,Magnesium,mg/l,2.000,50.000
+NH4N,Ammoniacal nitrogen,mg/l N,,0.390
+NO3N,Nitrate nitrogen,mg/l N,,11.300
+PH,pH,pH units,6.500,9.500
+PO4P,Orthophosphate phosphorus,mg/l P,,0.030
+POTASSIUM,Potassium,mg/l,,12.000
+SO4S,Sulphate sulphur,mg/l S,,83.000
+SODIUM,Sodium,mg/l,,200.000

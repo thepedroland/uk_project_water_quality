@@ -1,0 +1,43 @@
+
+ALKY
+ALUMINIUM
+CALCIUM
+CHLORIDE
+DOC
+IRON
+MAGNESIUM
+NH4N
+NO3N
+PH
+PO4P
+POTASSIUM
+SO4S
+SODIUM
+
+
+CREATE TABLE water_quality_limits (
+    code        VARCHAR(20) PRIMARY KEY,
+    parameter   VARCHAR(60) NOT NULL,
+    unit        VARCHAR(20) NOT NULL,
+    low_limit   DECIMAL(10,3) NULL,
+    high_limit  DECIMAL(10,3) NULL
+);
+
+INSERT INTO water_quality_limits (code, parameter, unit, low_limit, high_limit) VALUES
+('ALKY',      'Alkalinity',                'mg/l CaCO3', 10,   200),
+('ALUMINIUM', 'Aluminium',                 'ug/l',       NULL, 200),
+('CALCIUM',   'Calcium',                   'mg/l',       10,   100),
+('CHLORIDE',  'Chloride',                  'mg/l',       NULL, 250),
+('DOC',       'Dissolved organic carbon',  'mg/l',       NULL, 10),
+('IRON',      'Iron',                      'ug/l',       NULL, 200),
+('MAGNESIUM', 'Magnesium',                 'mg/l',       2,    50),
+('NH4N',      'Ammoniacal nitrogen',       'mg/l N',     NULL, 0.39),
+('NO3N',      'Nitrate nitrogen',          'mg/l N',     NULL, 11.3),
+('PH',        'pH',                        'pH units',   6.5,  9.5),
+('PO4P',      'Orthophosphate phosphorus', 'mg/l P',     NULL, 0.03),
+('POTASSIUM', 'Potassium',                 'mg/l',       NULL, 12),
+('SO4S',      'Sulphate sulphur',          'mg/l S',     NULL, 83),
+('SODIUM',    'Sodium',                    'mg/l',       NULL, 200);
+
+SELECT *
+FROM water_quality_limits;
