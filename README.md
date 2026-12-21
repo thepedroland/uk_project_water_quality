@@ -2,7 +2,7 @@
  
 An interactive dashboard exploring long-term stream water chemistry at UK Environmental Change Network (ECN) monitoring sites.
  
-![Dashboard showing potassium at sites T06 and T11](dashboard.png)
+![Dashboard showing potassium at sites T06 and T11](image_dash.png)
  
 ## Features
  
